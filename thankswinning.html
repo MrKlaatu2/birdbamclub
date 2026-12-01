@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Thankswinning Mahj Meter &amp; Official Rules | Bird Bam Mahjong Club</title>
-<meta name="description" content="Bird Bam's November open play contest. Every mahjong lowers the price of our Holiday Party. Read the official rules.">
+<title>Thankswinning Final Results &amp; Official Rules | Bird Bam Mahjong Club</title>
+<meta name="description" content="Final results of Bird Bam's November open play contest: 728 club mahjongs made the Holiday Party free for November players. Congratulations to our top mahjers!">
 <link rel="canonical" href="https://birdbamclub.com/thankswinning.html">
 <link rel="icon" type="image/png" href="images/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Barlow:wght@400;600;700&display=swap">
-<link rel="stylesheet" href="css/meter.css?v=20261031b">
+<link rel="stylesheet" href="css/meter.css?v=20261201">
 <style>
 :root{--cream:#F8F7F1;--sand:#EFEADB;--line:#DDD5BF;--charcoal:#2C2B28;--muted:#5F5B4E;--brown:#4A2F1B;--burgundy:#7C2524;--gold:#D4952B;--gold-soft:#F6E8C8;--green:#5D7F2E;--green-soft:#EEF3E2;--white:#fff;
   --display:"Barlow Condensed","Arial Narrow",Arial,sans-serif;--body:"Barlow","Segoe UI",system-ui,sans-serif;color-scheme:light}
@@ -49,6 +49,11 @@ h2.sec{font-family:var(--display);font-weight:800;font-size:2rem;text-transform:
 .top3 .who{display:block;font-weight:700;font-size:1.15rem;margin-top:4px;min-height:1.5em}
 .top3 .n{display:block;font-family:var(--display);font-weight:800;font-size:1.7rem;color:var(--burgundy);line-height:1.1}
 .top3 .prize{display:block;font-size:.9rem;color:var(--green);font-weight:700;margin-top:4px}
+.top3 .tie{display:block;font-family:var(--display);font-weight:800;font-size:.85rem;letter-spacing:.1em;text-transform:uppercase;color:var(--gold)}
+.next-contest{margin-top:22px;display:grid;grid-template-columns:150px 1fr;gap:16px;align-items:center;background:#fff;border:2px solid #8B1E1E;border-radius:14px;padding:12px 16px;text-decoration:none;color:var(--charcoal)}
+.next-contest img{width:100%;height:auto}
+.next-contest b{display:block;font-family:var(--display);font-weight:800;font-size:1.4rem;text-transform:uppercase;color:#8B1E1E}
+@media (max-width:600px){.next-contest{grid-template-columns:1fr;text-align:center}.next-contest img{width:180px;margin:0 auto}}
 @media (max-width:600px){.top3{grid-template-columns:minmax(0,1fr)}}
 /* rules */
 .rules{background:var(--white);border:2px solid var(--line);border-radius:16px;padding:6px 22px 18px;margin-top:16px}
@@ -90,28 +95,30 @@ footer a{color:#D9D4C4}
   <div class="hero">
     <img src="images/thankswinning-turkey.png" alt="" width="364" height="440">
     <div>
-      <p class="eyebrow">November 2026 open play contest</p>
+      <p class="eyebrow">November 2026 open play contest · Final results</p>
       <h1>Thanks<span class="hl">winning</span></h1>
       <p class="tag">Mahj together · Win together</p>
     </div>
   </div>
 
+  <a class="next-contest" href="holidayhands.html"><img src="images/holidayhands-logo.jpg" alt="" width="1000" height="400"><span><b>Now playing: Holiday Hands</b>December's contest: 20 special holiday hands. See the card &amp; prizes</span></a>
+
 
   <section id="meter" aria-labelledby="meter-h">
-    <h2 class="sec" id="meter-h">The Mahj Meter</h2>
-    <p style="margin:6px 0 16px;color:var(--muted)">Every mahjong at November open play counts. The higher the club total, the lower the price of our Holiday Party on Saturday, December 12.</p>
+    <h2 class="sec" id="meter-h">We did it!</h2>
+    <p style="margin:6px 0 16px;color:var(--muted)">Thank you to everyone who played! The club made enough mahjongs in November to make our Holiday Party on Saturday, December 12 FREE for everyone who attended at least one November open play.</p>
     <div id="meter-box"></div>
     <p class="status" id="meter-status"></p>
   </section>
 
   <section id="top" aria-labelledby="top-h">
-    <h2 class="sec" id="top-h">Top mahjers</h2>
+    <h2 class="sec" id="top-h">Congratulations, winners!</h2>
     <ol class="top3" id="top3">
       <li><span class="place">1st</span><span class="who">–</span><span class="n"></span><span class="prize">$100 gift certificate</span></li>
       <li><span class="place">2nd</span><span class="who">–</span><span class="n"></span><span class="prize">$50 gift certificate</span></li>
       <li><span class="place">3rd</span><span class="who">–</span><span class="n"></span><span class="prize">$25 gift certificate</span></li>
     </ol>
-    <div class="after" style="margin-top:16px"><a class="btn ghost" href="leaderboard.html">Full leaderboard &amp; find your name</a></div>
+    <div class="after" style="margin-top:16px"><a class="btn ghost" href="leaderboard.html">Final standings &amp; find your name</a></div>
   </section>
 
   <section id="rules" aria-labelledby="rules-h">
@@ -186,7 +193,7 @@ footer a{color:#D9D4C4}
   <div class="wrap"><span>© <span id="year">2026</span> Bird Bam Mahjong Club LLC</span><span><a href="index.html">Home</a> · <a href="privacy.html">Privacy policy</a></span></div>
 </footer>
 
-<script src="js/contest.js?v=20261031b"></script>
+<script src="js/contest.js?v=20261201"></script>
 <script>
 document.getElementById("year").textContent = new Date().getFullYear();
 (async function(){
@@ -195,11 +202,15 @@ document.getElementById("year").textContent = new Date().getFullYear();
   window.renderMeter(document.getElementById("meter-box"), 0, c);
   const {list, total} = await window.loadLeaderboard(c);
   window.renderMeter(document.getElementById("meter-box"), total, c);
-  document.getElementById("meter-status").textContent = list.length ? `${list.length} players have scored so far. Updated as we record mahjongs at the club.` : "The count starts November 1. Come play!";
+  document.getElementById("meter-status").textContent = `Final count: ${total.toLocaleString()} mahjongs by ${list.filter(x => x.pts > 0).length} players.`;
+  /* Winners by place; tied players share a place (and each get that prize) */
   const items = document.querySelectorAll("#top3 li");
-  list.filter(x => x.pts > 0).slice(0, 3).forEach((w,i) => {
-    items[i].querySelector(".who").textContent = w.name;
-    items[i].querySelector(".n").textContent = `${w.pts} mahjong${w.pts === 1 ? "" : "s"}`;
+  [1,2,3].forEach((place,i) => {
+    const w = list.filter(x => x.pts > 0 && x.rank === place);
+    if(!w.length) return;
+    items[i].querySelector(".who").innerHTML = (w.length > 1 ? `<small class="tie">${w.length}-way tie</small>` : "") + w.map(x => esc(x.name)).join("<br>");
+    items[i].querySelector(".n").textContent = `${w[0].pts} mahjong${w[0].pts === 1 ? "" : "s"}`;
+    if(w.length > 1) items[i].querySelector(".prize").textContent += " each";
   });
 })();
 </script>

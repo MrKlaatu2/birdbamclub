@@ -13,7 +13,7 @@
 <title>Bird Bam Mahjong Club | L.A.'s Premier Mahjong Destination in Encino</title>
 <meta name="description" content="L.A.'s Premier Mahjong Destination, in the Encino Town Center. American Mahjong open play six times a week, beginner classes, private and automatic tables, parties, and a mahjong boutique.">
 <link rel="icon" type="image/png" href="images/favicon.png">
-<link rel="stylesheet" href="css/meter.css?v=20261031b">
+<link rel="stylesheet" href="css/meter.css?v=20261201">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&display=swap">
@@ -262,6 +262,19 @@ section.block.band{background:var(--sand)}
 .contest h3 .hl{color:var(--orange)}
 .contest p{color:var(--muted);margin-top:8px;font-size:1rem}
 .tw-tag{font-family:var(--display);font-weight:800;font-size:1.15rem;letter-spacing:.06em;text-transform:uppercase;color:#5D7F2E!important;margin-top:2px!important}
+.hh-tag{font-family:var(--display);font-weight:800;font-size:1.15rem;letter-spacing:.02em;color:#16224D!important;margin-top:2px!important;line-height:1.25}
+.hh-tag b{color:#1E6B35}
+.hh-steps{list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.hh-steps li{background:#fff;border:2px solid var(--line);border-radius:12px;padding:10px 12px;font-size:.92rem;color:var(--muted);line-height:1.35}
+.hh-steps span{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:#8B1E1E;color:#fff;font-family:var(--display);font-weight:800;margin-bottom:4px}
+.hh-steps b{display:block;font-family:var(--display);font-weight:800;font-size:1.1rem;color:#16224D}
+.hh-prizes{margin-top:12px;background:var(--gold-soft);border-radius:12px;padding:12px 14px;text-align:center}
+.hh-prizes .hh-ph{margin:0!important;font-family:var(--display);font-weight:800;font-size:1.3rem;letter-spacing:.1em;text-transform:uppercase;color:#8B1E1E!important}
+.hh-prizes ul{list-style:none;margin:6px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.hh-prizes li{background:#fff;border-radius:10px;padding:8px;font-weight:600;font-size:.9rem;line-height:1.25;color:#16224D}
+.hh-prizes li b{display:block;font-family:var(--display);font-weight:800;font-size:1.2rem;color:#A8763E}
+.hh-prizes .hh-dbl{margin:8px 0 0!important;font-family:var(--display);font-weight:800;font-size:1.2rem;color:#1E6B35!important}
+@media (max-width:560px){.hh-steps,.hh-prizes ul{grid-template-columns:minmax(0,1fr)}}
 .tw-goal{margin-top:16px;background:#7C2524;color:#F8F7F1;border-radius:12px;padding:16px 18px;text-align:center;clip-path:polygon(0 0,100% 0,97% 50%,100% 100%,0 100%,3% 50%)}
 .tw-goal p{margin:0;color:#F8F7F1!important;font-size:1rem}
 .tw-goal b{color:#fff}
@@ -622,33 +635,35 @@ footer.site .brand p span{display:block;font-family:var(--body);font-weight:400;
         </div>
 
         <!-- Contest: shown between data-from and data-until (LA time); otherwise the fallback. Settings and live data come from js/contest.js. -->
-        <div class="panel" id="contest" data-contest="Thankswinning" data-from="2026-10-30" data-until="2026-11-30">
+        <div class="panel" id="contest" data-contest="Holiday Hands" data-from="2026-12-01" data-until="2026-12-31">
           <div class="contest">
             <div>
-              <button class="flyer-btn" type="button" data-full="images/thankswinning.jpg" data-alt="Thankswinning contest flyer, full size" aria-label="View the full Thankswinning flyer"><img src="images/thankswinning.jpg" alt="Thankswinning contest flyer" width="773" height="1000"></button>
+              <button class="flyer-btn" type="button" data-full="images/holidayhands.jpg" data-alt="Holiday Hands contest flyer, full size" aria-label="View the full Holiday Hands flyer"><img src="images/holidayhands.jpg" alt="Holiday Hands contest flyer" width="773" height="1000"></button>
               <p class="hint">Tap to enlarge</p>
             </div>
             <div>
-              <p class="eyebrow" id="contest-label">November's open play contest</p>
-              <h3>Thanks<span class="hl" style="color:#D4952B">winning</span></h3>
-              <p class="tw-tag">Mahj together · Win together</p>
+              <p class="eyebrow" id="contest-label">December's open play contest</p>
+              <h3 style="color:#8B1E1E">Holiday Hands</h3>
+              <p class="hh-tag">8 nights of Hanukkah + 12 days of Christmas = <b>20 special hands</b></p>
+              <p>An add-on card to play alongside your 2026 NMJL card.</p>
             </div>
           </div>
-          <div class="tw-goal">
-            <p class="tw-h">One club, one goal!</p>
-            <p>Every mahjong at open play counts toward one club total. The higher the total, the lower the price of our <b>Holiday Party</b> on <b>Sat, Dec 12</b>.</p>
-            <p class="tw-free">Mahj enough and the party is FREE!</p>
+          <ol class="hh-steps">
+            <li><span>1</span><b>Grab a card</b> Free at the front desk at any December open play</li>
+            <li><span>2</span><b>Make a Holiday Hand</b> It counts as a valid mahjong at the club</li>
+            <li><span>3</span><b>Get it stamped</b> Most stamped hands by Dec 31 wins</li>
+          </ol>
+          <div class="hh-prizes">
+            <p class="hh-ph">Prizes</p>
+            <ul>
+              <li><b>1st</b> One month free membership</li>
+              <li><b>2nd</b> $100 gift certificate</li>
+              <li><b>3rd</b> 4 free open plays in January</li>
+            </ul>
+            <p class="hh-dbl">Complete all 20 hands and DOUBLE YOUR PRIZE!</p>
           </div>
-          <p class="tw-plus"><b>Plus:</b> the top 3 mahjers win shop gift certificates!</p>
-          <div id="contest-meter" style="margin-top:18px"></div>
-          <div class="board">
-            <table>
-              <caption>Top mahjers</caption>
-              <tbody><tr><td colspan="3">The count starts November 1.</td></tr></tbody>
-            </table>
-          </div>
-          <div class="contest-links"><a class="btn ghost small" href="thankswinning.html">Mahj Meter &amp; rules</a><a class="btn ghost small" href="leaderboard.html">Full leaderboard</a></div>
-          <p class="fine">Attend at least 1 open play in November to get the club price. Open to players 18+. <a href="hallowin-winners.html">See the HalloWIN winners</a></p>
+          <div class="contest-links"><a class="btn ghost small" href="holidayhands.html">See the hands &amp; rules</a><a class="btn ghost small" href="thankswinning.html">Thankswinning results</a></div>
+          <p class="fine">Open to players 18+. Winners announced by January 4. <a href="hallowin-winners.html">See the HalloWIN winners</a></p>
         </div>
         <template id="contest-fallback">
           <h3>Open play contests</h3>
@@ -943,7 +958,7 @@ footer.site .brand p span{display:block;font-family:var(--body);font-weight:400;
   <img id="flyer-img" alt="">
 </dialog>
 
-<script src="js/contest.js?v=20261031b"></script>
+<script src="js/contest.js?v=20261201"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/js/brands.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/js/fontawesome.min.js"></script>
 <script>

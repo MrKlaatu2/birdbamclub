@@ -1,6 +1,7 @@
 /* Bird Bam monthly contests: settings and live leaderboard.
    Add each month's contest to CONTESTS below. The site shows the contest whose dates include today
    (Los Angeles time); between contests it shows the most recent one.
+   type "card": paper-card contest with no online leaderboard (Holiday Hands).
    Leaderboard sheet layout: column A = name, B = points or mahjongs, C = instant-prize emoji (optional).
    type "points": individual points race (HalloWIN). type "meter": club-wide total with price tiers (Thankswinning). */
 window.CONTESTS = [
@@ -44,7 +45,19 @@ window.CONTESTS = [
   winners: 3,
   prizes: [["1st","$100 gift certificate"],["2nd","$50 gift certificate"],["3rd","$25 gift certificate"]],
   fine: "Open to players 18+. Void where prohibited. See official rules.",
-  snapshot: []
+  final: true,
+  /* Final standings (Dec 1, 2026), shown if the sheet can't be reached */
+  snapshot: [["Albert L.", "5", ""], ["Alexis M.", "6", ""], ["Andrea Y.", "3", ""], ["Angela L.", "3", ""], ["Anna R.", "17", ""], ["Annette W.", "2", ""], ["Audra P.", "3", ""], ["Bahara J.", "1", ""], ["Barbara S.", "0", ""], ["Bing W.", "24", ""], ["Bonnie R.", "0", ""], ["Camryn K.", "1", ""], ["Carrie G.", "1", ""], ["Cathy M.", "6", ""], ["Curran C.", "0", ""], ["Dana K-C.", "0", ""], ["Danielle L.", "4", ""], ["Debbie W.", "44", ""], ["Deborah I-S.", "1", ""], ["Deidre B.", "4", ""], ["Delby G.", "3", ""], ["Diana G.", "7", ""], ["Diana W.", "3", ""], ["Donna G.", "3", ""], ["Donna N.", "4", ""], ["Donna W.", "3", ""], ["Doribeth E.", "0", ""], ["Elise S.", "1", ""], ["Elizabeth S.", "22", ""], ["Eloise Z.", "5", ""], ["Erica P.", "3", ""], ["Ester L.", "4", ""], ["Esther W.", "1", ""], ["Eugene O.", "3", ""], ["Evie S.", "2", ""], ["Fonda S.", "5", ""], ["Francine K.", "0", ""], ["Francine P.", "5", ""], ["Grace T.", "1", ""], ["Gwenda C.", "19", ""], ["Heather S.", "3", ""], ["Inae H.", "2", ""], ["Jack Z.", "5", ""], ["Jane G.", "13", ""], ["Jane M.", "14", ""], ["Jay G.", "1", ""], ["Jennifer G.", "1", ""], ["Jennifer H.", "1", ""], ["Jennifer J.", "2", ""], ["Jennifer U.", "4", ""], ["Jenny A.", "0", ""], ["Jill L.", "0", ""], ["Jill S.", "14", ""], ["Joanna K.", "1", ""], ["Joanne O.", "3", ""], ["Jodi K.", "2", ""], ["Joely B.", "2", ""], ["John B.", "3", ""], ["Julia E.", "1", ""], ["Kabrel G.", "2", ""], ["Kara R.", "1", ""], ["Karen C.", "1", ""], ["Karen F.", "1", ""], ["Karen M.", "1", ""], ["Kathlene B.", "1", ""], ["Kevin S.", "1", ""], ["Kimberly F.", "4", ""], ["Kristen T.", "2", ""], ["Liza F.", "1", ""], ["Lori C.", "1", ""], ["Lori G.", "8", ""], ["Lynn K.", "11", ""], ["Lynne P.", "0", ""], ["Maeghan G.", "1", ""], ["Manette R.", "3", ""], ["Margarita S.", "1", ""], ["Marsha A.", "26", ""], ["Marsha P.", "2", ""], ["Mary Ann H.", "26", ""], ["Mary B.", "1", ""], ["Mary E.", "4", ""], ["Maryl K.", "2", ""], ["Megan P.", "1", ""], ["Michael K.", "9", ""], ["Michelle C.", "12", ""], ["Michelle N.", "2", ""], ["Michelle R.", "3", ""], ["Mindy C.", "1", ""], ["Mirit R.", "3", ""], ["Nancy L.", "46", ""], ["Natalie B.", "1", ""], ["Nicole B.", "4", ""], ["Niusha F.", "1", ""], ["Pamela G.", "2", ""], ["Pamela H.", "12", ""], ["Patricia R.", "3", ""], ["Patty P.", "24", ""], ["Randi G.", "4", ""], ["Raya S.", "0", ""], ["Richard M.", "0", ""], ["Rick C.", "1", ""], ["Robert C.", "9", ""], ["Robin O.", "0", ""], ["Samantha B.", "1", ""], ["Sanam A.", "13", ""], ["Sanoo K.", "15", ""], ["Sarah A.", "16", ""], ["Sarah B.", "13", ""], ["Sarah R.", "2", ""], ["Sarah Z.", "26", ""], ["Sharon L.", "1", ""], ["Shelly S.", "5", ""], ["Sherrie B.", "17", ""], ["Shirley L.", "7", ""], ["Shohreh B.", "10", ""], ["Stephanie S.", "9", ""], ["Stephen L.", "3", ""], ["Stephen W.", "2", ""], ["Sunny G.", "1", ""], ["Susan H.", "5", ""], ["Suzan K.", "12", ""], ["Suzanne S.", "5", ""], ["Tina L.", "10", ""], ["Traci N.", "3", ""], ["Tracy L.", "10", ""], ["Tracy N.", "3", ""], ["Var G.", "9", ""]]
+},
+{
+  /* type "card": scored on paper cards at the club, no online leaderboard */
+  name: "Holiday Hands",
+  type: "card",
+  accent: "#8B1E1E",
+  titleHtml: 'Holiday <span class="hl">Hands</span>',
+  month: "2026-12",
+  from: "2026-12-01", until: "2026-12-31",
+  rules: "holidayhands.html"
 }
 ];
 
@@ -53,6 +66,9 @@ window.CONTESTS = [
   const today = `${p.year}-${p.month}-${p.day}`;
   const list = window.CONTESTS;
   window.CONTEST = list.find(c => today >= c.from && today <= c.until) || [...list].reverse().find(c => today > c.until) || list[0];
+  /* The leaderboard page shows the current contest if it has one; otherwise the most recent contest that did */
+  const hasBoard = c => c.type !== "card";
+  window.BOARD_CONTEST = hasBoard(window.CONTEST) ? window.CONTEST : [...list].reverse().find(c => hasBoard(c) && today > c.until) || list[0];
   window.contestByName = name => list.find(c => c.name.toLowerCase() === String(name).toLowerCase());
 })();
 
