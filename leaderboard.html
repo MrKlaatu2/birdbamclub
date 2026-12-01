@@ -145,7 +145,7 @@ footer a{color:#D9D4C4}
 
   if(now && now !== c && now.type === "card"){
     const n = document.createElement("p"); n.className = "now-playing";
-    n.innerHTML = `<b>Now playing: ${esc(now.name)}!</b> ${months[+now.month.slice(5)-1]}'s contest is scored on cards at the club. <a href="${esc(now.rules)}">See the hands &amp; rules</a>`;
+    n.innerHTML = `<b>Now playing: ${esc(now.name)}!</b> ${months[+now.month.slice(5)-1]}'s contest is scored on cards at the club. <a href="${esc(now.rules)}">See the rules &amp; prizes</a>`;
     document.getElementById("intro").after(n);
   }
   const {list, total} = await window.loadLeaderboard(c);

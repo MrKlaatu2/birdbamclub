@@ -96,17 +96,12 @@ footer a{color:#D9D4C4}
 .prizes .pz{display:block;font-weight:700;color:var(--hh-navy);line-height:1.25}
 .prizes .pz small{display:block;font-weight:400;color:var(--muted);font-size:.85rem;margin-top:3px}
 .prizes .dbl{margin:12px 0 0;text-align:center;font-family:var(--display);font-weight:800;font-size:1.45rem;color:var(--hh-green)}
-.cardimg{display:block;width:100%;padding:0;border:2px solid var(--line);border-radius:12px;background:#fff;cursor:zoom-in;overflow:hidden}
-.cardimg img{display:block;width:100%;height:auto}
 .rules h3{color:var(--hh-navy)}
 .rules .facts th{background:none;width:150px}
 .rules table{width:100%}
 .rules .tablewrap{overflow-x:auto}
 .rules .callout{background:var(--sand);border-radius:10px;padding:12px 16px;margin:12px 0}
 .rules .bonus{font-family:var(--display);font-weight:800;color:var(--hh-green);font-size:1.5rem;text-align:center;margin:6px 0 12px}
-dialog.zoom{padding:0;border:0;max-width:96vw;max-height:94vh;background:transparent}
-dialog.zoom img{display:block;max-width:96vw;max-height:94vh;width:auto;height:auto;border-radius:8px}
-dialog.zoom::backdrop{background:rgba(0,0,0,.8)}
 @media (max-width:640px){.steps,.prizes ul{grid-template-columns:minmax(0,1fr)}.rules .facts th{width:110px}}
 </style>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-BVVCYT1LLT"></script>
@@ -148,11 +143,6 @@ dialog.zoom::backdrop{background:rgba(0,0,0,.8)}
     <p class="dbl">Complete all 20 hands and DOUBLE YOUR PRIZE!</p>
   </div>
 
-  <section id="card" aria-labelledby="card-h">
-    <h2 class="sec" id="card-h">The 20 Holiday Hands</h2>
-    <p style="margin:6px 0 14px;color:var(--muted)">Here's the card. Pick up your own free copy at the front desk, then bring it back to the desk before you leave each day.</p>
-    <button class="cardimg" type="button" data-full="images/holidayhands-card.jpg" aria-label="View the Holiday Hands card full size"><img src="images/holidayhands-card.jpg" alt="Holiday Hands card listing 20 holiday mahjong hands: 8 Hanukkah, 7 Christmas, 2 Winter and 3 New Year's hands" width="1600" height="1005"></button>
-  </section>
 
   <section id="rules" aria-labelledby="rules-h">
     <h2 class="sec" id="rules-h">Official rules</h2>
@@ -219,12 +209,8 @@ dialog.zoom::backdrop{background:rgba(0,0,0,.8)}
   <div class="wrap"><span>© <span id="year">2026</span> Bird Bam Mahjong Club LLC</span><span><a href="index.html">Home</a> · <a href="privacy.html">Privacy policy</a></span></div>
 </footer>
 
-<dialog class="zoom" id="zoom"><img alt=""></dialog>
 <script>
 document.getElementById("year").textContent = new Date().getFullYear();
-const dlg = document.getElementById("zoom");
-document.querySelectorAll("[data-full]").forEach(b => b.addEventListener("click", () => { dlg.querySelector("img").src = b.dataset.full; dlg.querySelector("img").alt = b.getAttribute("aria-label"); dlg.showModal(); }));
-dlg.addEventListener("click", () => dlg.close());
 </script>
 </body>
 </html>
