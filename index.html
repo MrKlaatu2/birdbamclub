@@ -157,6 +157,14 @@ nav.main a:hover{color:var(--burgundy)}
 .lockup .l1{color:var(--brown);font-weight:700;font-size:1.6rem;letter-spacing:.2em;margin-bottom:6px}
 .lockup .l2,.lockup .l3{color:var(--burgundy);font-size:clamp(2.5rem,5vw,4rem)}
 .intro p.lede{margin-top:14px;color:var(--charcoal)}
+.gift-strip{grid-column:1/-1;display:flex;align-items:center;gap:16px;margin-top:4px;padding:12px 16px 12px 14px;background:#fff;border:3px dashed var(--gold);border-radius:14px;text-decoration:none;color:var(--charcoal);box-shadow:0 4px 0 var(--gold-soft);transition:transform .15s}
+.gift-strip:hover{transform:translateY(-2px)}
+.gift-strip svg{width:52px;flex:none;transform:rotate(-6deg)}
+.gift-strip .gs-text{display:grid;gap:2px;flex:1 1 auto;min-width:0}
+.gift-strip .gs-h{font-family:var(--display);font-weight:800;font-size:1.45rem;line-height:1.05;text-transform:uppercase;color:var(--burgundy)}
+.gift-strip .gs-s{font-size:.95rem;color:var(--muted)}
+.gift-strip .gs-btn{flex:none;background:var(--gold);color:#2C2B28;font-family:var(--display);font-weight:800;text-transform:uppercase;letter-spacing:.04em;font-size:1rem;padding:12px 16px;border-radius:10px}
+@media (max-width:560px){.gift-strip{flex-wrap:wrap;gap:12px}.gift-strip .gs-text{flex:1 1 0}.gift-strip .gs-btn{flex:1 1 100%;text-align:center}}
 .paths{grid-column:1/-1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:6px}
 .paths .btn{min-height:60px;font-size:1.15rem;padding:8px 12px}
 .announce{background:var(--white);border:3px solid var(--charcoal);border-radius:18px;overflow:hidden;box-shadow:8px 8px 0 var(--burgundy);display:flex;flex-direction:column;min-width:0}
@@ -522,6 +530,11 @@ footer.site .brand p span{display:block;font-family:var(--body);font-weight:400;
           <h1 class="lockup" id="lockup"><span class="l1">L.A.'s Premier</span><span class="l2">Mahjong</span><span class="l3">Destination</span></h1>
           <p class="lede">Bird Bam is a mahjong club and shop in the Encino Town Center, with 16 standard tables and 2 automatic tables. Join a game at open play, learn in a beginner class, book a private table or party, and shop for mahjong gear, all in one place.</p>
         </div>
+        <a class="gift-strip" data-until="2026-12-31" href="https://checkout.yourgift.cards/29982598-332b-41a9-a807-b48d6b77d2b9" target="_blank" rel="noopener">
+          <svg viewBox="0 0 100 120" aria-hidden="true"><rect x="14" y="30" width="72" height="86" rx="12" fill="#5E1A19"/><rect x="8" y="30" width="72" height="86" rx="12" fill="#E7E2D4" stroke="#5E1A19" stroke-width="3"/><rect x="4" y="30" width="72" height="86" rx="12" fill="#F8F7F1" stroke="#2C2B28" stroke-width="4"/><rect x="34" y="31" width="12" height="83" fill="#C8963A"/><rect x="6" y="64" width="68" height="12" fill="#C8963A"/><path d="M40 30 C26 6 6 14 18 28 C24 34 34 32 40 30 Z" fill="#E2B65A" stroke="#2C2B28" stroke-width="3" stroke-linejoin="round"/><path d="M40 30 C54 6 74 14 62 28 C56 34 46 32 40 30 Z" fill="#E2B65A" stroke="#2C2B28" stroke-width="3" stroke-linejoin="round"/><circle cx="40" cy="30" r="6" fill="#C8963A" stroke="#2C2B28" stroke-width="3"/></svg>
+          <span class="gs-text"><span class="gs-h">Give the gift of mahjong</span><span class="gs-s">Gift certificates, delivered instantly by email</span></span>
+          <span class="gs-btn">Shop gift certificates</span>
+        </a>
         <div class="paths">
           <a class="btn primary" href="#play">Join a game</a>
           <a class="btn primary" href="#learn">Learn to play</a>
@@ -980,6 +993,7 @@ function laNow(){
   return {date:`${p.year}-${p.month}-${p.day}`, month:`${p.year}-${p.month}`, day:days[p.weekday], hour:(+p.hour%24)+(+p.minute)/60};
 }
 const now = laNow();
+document.querySelectorAll(".gift-strip[data-until]").forEach(el => { if(now.date > el.dataset.until) el.remove(); });
 document.getElementById("year").textContent = now.date.slice(0,4);
 
 /* Logo: back to the top of the home page */
