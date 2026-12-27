@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Windfall – Official Rules | Bird Bam Mahjong Club</title>
+<meta name="description" content="Official rules for Windfall, Bird Bam Mahjong Club's January 2027 open play team contest: four teams, four winds, and a free week of membership for the winning team.">
+<link rel="canonical" href="https://birdbamclub.com/windfall.html">
+<meta property="og:title" content="Windfall | Bird Bam Mahjong Club">
+<meta property="og:description" content="Four Teams. Four Winds. Don't blow your chance! January open play contest at Bird Bam.">
+<meta property="og:image" content="https://birdbamclub.com/images/windfall.jpg">
+<link rel="icon" type="image/png" href="images/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Barlow:wght@400;600;700&display=swap">
+<style>
+:root{--cream:#F8F7F1;--sand:#EFEADB;--line:#DDD5BF;--charcoal:#2C2B28;--muted:#5F5B4E;--brown:#4A2F1B;--burgundy:#7C2524;--gold:#D4952B;--gold-soft:#F6E8C8;--green:#5D7F2E;--green-soft:#EEF3E2;--white:#fff;
+  --display:"Barlow Condensed","Arial Narrow",Arial,sans-serif;--body:"Barlow","Segoe UI",system-ui,sans-serif;color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:var(--cream);color:var(--charcoal);font-family:var(--body);font-size:18px;line-height:1.5}
+a{color:var(--burgundy)}
+a:focus-visible,input:focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:4px}
+.wrap{max-width:860px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+header{border-bottom:2px solid var(--line);background:var(--cream)}
+header .wrap{max-width:1160px;display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:12px}
+header img{height:56px;width:auto;display:block}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:6px 18px;border-radius:10px;font-family:var(--display);font-weight:700;font-size:1.1rem;letter-spacing:.04em;text-transform:uppercase;text-decoration:none;border:2px solid var(--burgundy);white-space:nowrap}
+.btn.primary{background:var(--burgundy);color:var(--cream)}
+.btn.ghost{color:var(--burgundy)}
+.head-links{display:flex;gap:10px;align-items:center}
+.head-links a.home{font-family:var(--display);font-weight:700;font-size:1.1rem;letter-spacing:.05em;text-transform:uppercase;text-decoration:none;color:var(--charcoal)}
+main{padding-block:32px 64px}
+
+/* hero */
+.hero{display:grid;grid-template-columns:150px 1fr;gap:22px;align-items:center}
+.hero img{width:100%;height:auto;display:block}
+.eyebrow{font-family:var(--display);font-weight:700;font-size:1.25rem;letter-spacing:.12em;text-transform:uppercase;color:var(--brown);margin:0}
+h1{font-family:var(--display);font-weight:800;font-size:clamp(3rem,10vw,5rem);text-transform:uppercase;line-height:.95;margin:4px 0 0;color:var(--burgundy)}
+h1 .hl{color:var(--gold)}
+.tag{font-family:var(--display);font-weight:800;font-size:clamp(1.25rem,4vw,1.6rem);letter-spacing:.06em;text-transform:uppercase;color:var(--green);margin:6px 0 0}
+
+
+section{margin-top:36px}
+h2.sec{font-family:var(--display);font-weight:800;font-size:2rem;text-transform:uppercase;letter-spacing:.03em;margin:0;color:var(--burgundy)}
+/* meter + top 3 */
+.status{font-size:.9rem;color:var(--muted);margin-top:8px;min-height:1.3em}
+.top3{list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.top3 li{background:var(--white);border:2px solid var(--line);border-top:6px solid var(--gold);border-radius:14px;padding:14px 16px;text-align:center}
+.top3 li:first-child{border-top-color:var(--burgundy)}
+.top3 .place{font-family:var(--display);font-weight:800;font-size:1.1rem;letter-spacing:.1em;text-transform:uppercase;color:var(--brown)}
+.top3 .who{display:block;font-weight:700;font-size:1.15rem;margin-top:4px;min-height:1.5em}
+.top3 .n{display:block;font-family:var(--display);font-weight:800;font-size:1.7rem;color:var(--burgundy);line-height:1.1}
+.top3 .prize{display:block;font-size:.9rem;color:var(--green);font-weight:700;margin-top:4px}
+@media (max-width:600px){.top3{grid-template-columns:minmax(0,1fr)}}
+/* rules */
+.rules{background:var(--white);border:2px solid var(--line);border-radius:16px;padding:6px 22px 18px;margin-top:16px}
+.rules h3{font-family:var(--display);font-weight:800;font-size:1.45rem;letter-spacing:.04em;text-transform:uppercase;color:var(--brown);margin:20px 0 4px}
+.rules p,.rules li{margin:6px 0}
+.rules ul{padding-left:1.2em;margin:6px 0}
+.rules table{border-collapse:collapse;margin:10px 0;font-variant-numeric:tabular-nums;min-width:240px}
+.rules th,.rules td{border:1px solid var(--line);padding:6px 14px;text-align:left}
+.rules th{background:var(--sand);font-weight:700}
+.after{margin-top:26px;display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.fine{font-size:.85rem;color:var(--muted);margin-top:12px}
+footer{background:#1F1E1C;color:#A9A493;font-size:.88rem}
+footer .wrap{max-width:1160px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 20px;padding-block:16px}
+footer a{color:#D9D4C4}
+@media (max-width:600px){
+  header img{height:44px}.head-links a.home{display:none}
+  .hero{grid-template-columns:1fr;gap:8px;text-align:center}
+  .hero img{width:110px;margin:0 auto}
+  h1{font-size:clamp(2.2rem,10vw,3.6rem)}
+  .tag{font-size:clamp(1rem,4.4vw,1.4rem)}
+  .rules{padding:4px 16px 14px}
+}
+
+/* Windfall */
+:root{--w-red:#7A1F2B;--w-green:#1F4D3A;--w-gold:#F2B632;--w-sky:#E6F1F3;--w-blue:#5FA6B5}
+.wf-hero{text-align:center}
+.wf-hero h1{color:var(--w-red);font-size:clamp(4rem,17vw,8rem);line-height:.9}
+.wf-hero .tag{color:var(--charcoal);text-transform:none;letter-spacing:0;font-size:clamp(1.35rem,5vw,2rem);margin-top:18px}
+.tiles{display:flex;justify-content:center;gap:clamp(10px,3vw,26px);margin:16px 0 0;padding:0;list-style:none}
+.tiles li{position:relative;width:clamp(62px,17vw,96px);aspect-ratio:3/4;background:#FFFDF6;border:2px solid var(--charcoal);border-radius:14px;box-shadow:5px 5px 0 var(--w-green);display:grid;place-items:center}
+.tiles li:nth-child(odd){transform:rotate(-5deg)}.tiles li:nth-child(even){transform:rotate(4deg)}
+.tiles span{position:absolute;left:8px;top:2px;font-weight:700;font-size:1.05rem;color:var(--w-red)}
+.tiles img{width:62%;height:auto;margin-top:20%}
+.steps{list-style:none;margin:26px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.steps li{background:var(--white);border:2px solid var(--line);border-radius:14px;padding:14px 16px;display:grid;grid-template-columns:34px 1fr;gap:10px;align-items:start}
+.steps .num{width:34px;height:34px;border-radius:50%;background:var(--w-red);color:#fff;display:grid;place-items:center;font-family:var(--display);font-weight:800;font-size:1.2rem}
+.steps b{display:block;font-family:var(--display);font-weight:800;font-size:1.25rem;color:var(--w-green);line-height:1.15}
+.steps span.t{font-size:.95rem;color:var(--muted)}
+.win{margin-top:16px;background:var(--w-red);color:#fff;border-radius:16px;padding:18px 16px;text-align:center}
+.win h2{margin:0;font-family:var(--display);font-weight:800;font-size:clamp(1.8rem,6vw,2.6rem);line-height:1.05}
+.win p{margin:6px 0 0}.win .big{font-weight:700;font-size:1.15rem}
+.rules h3{color:var(--w-green)}
+.rules .facts th{background:none;width:150px}
+.rules table{width:100%}
+.rules td.n,.rules th.n{text-align:right;width:90px;font-weight:700}
+.rules .callout{background:var(--w-sky);border-radius:10px;padding:12px 16px;margin:12px 0}
+@media (max-width:640px){.steps{grid-template-columns:minmax(0,1fr)}.rules .facts th{width:110px}}
+</style>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-BVVCYT1LLT"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-BVVCYT1LLT');</script>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a href="index.html"><img src="images/logo.svg" alt="Bird Bam Mahjong Club" width="140" height="56"></a>
+    <div class="head-links">
+      <a class="home" href="index.html">Home</a>
+      <a class="btn primary" href="https://birdbammahjongclub.playbypoint.com/programs/mahj-open-play" target="_blank" rel="noopener">Book a seat</a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="wf-hero">
+    <p class="eyebrow">January 2027 open play contest</p>
+    <h1>Windfall</h1>
+    <ul class="tiles"><li><span>N</span><img src="images/windfall-n.png" alt="North wind tile"></li><li><span>E</span><img src="images/windfall-e.png" alt="East wind tile"></li><li><span>W</span><img src="images/windfall-w.png" alt="West wind tile"></li><li><span>S</span><img src="images/windfall-s.png" alt="South wind tile"></li></ul>
+    <p class="tag">Four Teams. Four Winds. Don’t blow your chance!</p>
+  </div>
+
+  <ol class="steps">
+    <li><span class="num">1</span><span><b>Draw your team</b><span class="t">Pull a wind tile at your first January open play</span></span></li>
+    <li><span class="num">2</span><span><b>Come play</b><span class="t">Every visit and every mahjong earns team points</span></span></li>
+    <li><span class="num">3</span><span><b>Win together</b><span class="t">The team with the most points on January 31 wins</span></span></li>
+  </ol>
+
+  <div class="win">
+    <h2>Win a FREE WEEK of membership!</h2>
+    <p class="big">Unlimited open play, 10% off in the shop, and snack bar discounts</p>
+    <p>For the winning team, February 1–7. Existing members get a free one-week extension.</p>
+  </div>
+
+  <section id="rules" aria-labelledby="rules-h">
+    <h2 class="sec" id="rules-h">Official rules</h2>
+    <div class="rules">
+<h3>The contest at a glance</h3>
+<table class="facts">
+<tr><th>Sponsor</th><td>Bird Bam Mahjong Club LLC, 17200 Ventura Blvd, Suite 115, Encino, CA 91316</td></tr>
+<tr><th>Contest period</th><td>January 3 through January 31, 2027, during the 25 scheduled open play sessions</td></tr>
+<tr><th>Who can play</th><td>Players 18+ who already know how to play American Mahjong</td></tr>
+<tr><th>How to win</th><td>Be on the team with the most points after the last session on January 31, and play at least twice in January</td></tr>
+<tr><th>Prize</th><td>A free week of membership, February 1–7, 2027</td></tr>
+</table>
+<p>No purchase necessary. See <a href="#free-entry">Free entry by mail</a>. Owners and staff of Bird Bam Mahjong Club LLC are not eligible to win.</p>
+
+<h3>Teams</h3>
+<ul>
+<li>There are four teams: North, East, West, and South. Each has a captain chosen by Bird Bam.</li>
+<li>At your first January open play, draw one tile from a bag of 16 wind tiles, four of each wind. That’s your team for the whole month.</li>
+<li>Drawn tiles stay out of the bag until all 16 are gone. Then they all go back in.</li>
+<li>Everyone draws separately. Teams can’t be chosen, traded, or changed.</li>
+</ul>
+
+<h3>Points</h3>
+<p>All points go to your team.</p>
+<table>
+<tr><th>How your team earns points</th><th class="n">Points</th></tr>
+<tr><td>Each open play session you attend</td><td class="n">3</td></tr>
+<tr><td>Each mahjong you make</td><td class="n">1</td></tr>
+<tr><td>Bonus on your 3rd visit</td><td class="n">+3</td></tr>
+<tr><td>Bonus on your 5th visit</td><td class="n">+5</td></tr>
+<tr><td>Bonus on your 10th visit</td><td class="n">+10</td></tr>
+<tr><td>Bonus for attending all 25 open plays</td><td class="n">+25</td></tr>
+<tr><td><strong>Tailwind Bonus:</strong> 5 or more teammates at the same session</td><td class="n">+5</td></tr>
+</table>
+<ul>
+<li>Each session counts as one visit. Playing both sessions on a Thursday counts as two.</li>
+<li>Any open play counts: paid, member, 6-pack, or guest pass.</li>
+<li>Bonuses add up. A player who comes 10 times earns the 3rd, 5th, and 10th visit bonuses.</li>
+<li>The Tailwind Bonus is 5 points per team, per session, no matter how many more than 5 teammates come. Captains count.</li>
+<li>Mahjongs are recorded the same way as in our past contests. Only mahjongs made at January open play count.</li>
+<li>Classes, clinics, private tables, and special events don’t count.</li>
+<li>Bird Bam may announce surprise bonus days during the month. They’ll apply to every team.</li>
+</ul>
+
+<h3>Winning and ties</h3>
+<ul>
+<li>The team with the most points after the last session on Sunday, January 31, 2027 wins.</li>
+<li>If teams tie, the team with the most total visits wins. If they’re still tied, the team with the most mahjongs wins. If that’s a tie too, both teams win.</li>
+<li>To share in the prize, you must have at least two January visits.</li>
+<li>We’ll announce the winning team by email and at the club by February 1, 2027.</li>
+</ul>
+
+<h3>The prize</h3>
+<ul>
+<li><strong>If you’re not a member:</strong> your free week runs February 1–7, 2027. It includes unlimited open play, 10% off in the shop (NMJL cards excluded), and member prices at the snack bar.</li>
+<li><strong>If you’re a member:</strong> we’ll move your renewal date back one week at no charge.</li>
+<li>The free week doesn’t include guest passes, a free private table, or other monthly member perks.</li>
+<li>The free week ends on its own. It doesn’t renew, and there’s nothing to cancel.</li>
+<li>Prizes have no cash value and can’t be transferred, exchanged, or saved for later.</li>
+</ul>
+
+<h3 id="free-entry">Free entry by mail</h3>
+<p>You can join a team without paying or playing:</p>
+<ol>
+<li><strong>Create a free account.</strong> You need a Bird Bam <a href="https://birdbammahjongclub.playbypoint.com/users/sign_up" target="_blank" rel="noopener">PlaybyPoint account</a>. The name and contact information on your cards must match it.</li>
+<li><strong>Come in to draw your team.</strong> Visit the club during any January open play session to draw your wind tile in person, just like everyone else. You don’t need to pay, play, or buy anything.</li>
+<li><strong>Fill out a card.</strong> By hand, print your full name, phone number, mailing address, email address, your team (North, East, West, or South), and “January 2027 Contest Entry” on a 3" x 5" card. Copies and printed or typed cards don’t count.</li>
+<li><strong>Mail it.</strong> Send each card in its own stamped envelope to the sponsor’s address above. Cards can’t be dropped off, emailed, or sent together.</li>
+</ol>
+<ul>
+<li>Every card must name the team you drew. Cards with no team or the wrong team don’t count.</li>
+<li>Each valid card counts as one visit: 3 points, plus any visit bonuses you reach. Coming in to draw doesn’t count as a visit. As with open play, you need at least two visits to share in the prize. Cards don’t earn mahjong points or count toward the Tailwind Bonus.</li>
+<li>Limit one card per person per week, up to four in all. Weeks run Sunday through Saturday, based on the postmark: January 3–9, 10–16, 17–23, and 24–30. All cards must arrive by Saturday, January 30, 2027.</li>
+<li>Late, incomplete, or unreadable cards don’t count. Bird Bam isn’t responsible for lost or delayed mail.</li>
+</ul>
+
+<h3>Fine print</h3>
+<ul>
+<li><strong>Team emails:</strong> captains can email their team through the club. We never give captains or teammates your email address or phone number. Reply STOP to any team email to opt out of Windfall team emails.</li>
+<li><strong>Fair play:</strong> Bird Bam may disqualify anyone who tampers with records or doesn’t play in good faith.</li>
+<li><strong>Changes:</strong> Bird Bam may correct errors, or change or end the contest if something outside our control affects it. Any change will be posted at the club and on this page.</li>
+<li><strong>Void where prohibited.</strong></li>
+<li><strong>Questions:</strong> ask at the front desk, or contact us at <a href="mailto:info@birdbamclub.com">info@birdbamclub.com</a> or <a href="tel:+18185647289">(818) 564-7289</a>.</li>
+</ul>
+<p>By taking part, players agree to these rules and to Bird Bam’s decisions, which are final.</p>
+    </div>
+  </section>
+
+  <div class="after">
+    <a class="btn primary" href="https://birdbammahjongclub.playbypoint.com/programs/mahj-open-play" target="_blank" rel="noopener">Book open play</a>
+    <a class="btn ghost" href="holidayhands.html">Holiday Hands</a>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap"><span>© <span id="year">2026</span> Bird Bam Mahjong Club LLC</span><span><a href="index.html">Home</a> · <a href="privacy.html">Privacy policy</a></span></div>
+</footer>
+
+<script>
+document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
