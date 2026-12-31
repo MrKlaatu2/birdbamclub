@@ -19,9 +19,9 @@ a{color:var(--red)}a:focus-visible{outline:3px solid var(--gold);outline-offset:
 .wrap{max-width:1840px;margin:0 auto;padding:18px max(16px,env(safe-area-inset-right,0px)) 28px max(16px,env(safe-area-inset-left,0px))}
 .top{display:flex;align-items:center;justify-content:space-between;gap:16px 28px;flex-wrap:wrap}
 .top img.logo{height:62px;width:auto;display:block}
-.name{text-align:center;flex:1 1 300px}
-h1{font-family:var(--display);font-weight:800;font-size:clamp(3.2rem,6vw,5rem);line-height:.9;text-transform:uppercase;color:var(--red);margin:0}
-.sub{margin:6px 0 0;font-weight:600;font-size:1.1rem}
+.name{text-align:center;flex:1 1 300px;min-width:0}
+h1{margin:0;line-height:0}h1 img{width:min(100%,720px);height:auto}
+.sub{margin:4px 0 0;font-weight:600;font-size:1.1rem}
 .when{font-size:.95rem;color:var(--muted);margin:0;min-width:190px;text-align:right}
 .teams{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin:20px 0 0;padding:0;list-style:none}
 .team{background:#fff;border:2px solid var(--line);border-radius:16px;overflow:hidden}
@@ -44,12 +44,12 @@ h1{font-family:var(--display);font-weight:800;font-size:clamp(3.2rem,6vw,5rem);l
 .btn{display:inline-flex;align-items:center;min-height:44px;padding:6px 18px;border-radius:10px;font-family:var(--display);font-weight:700;font-size:1.15rem;letter-spacing:.03em;text-decoration:none;border:2px solid var(--red);background:var(--red);color:#fff}
 .btn.ghost{background:none;color:var(--red)}button.btn{cursor:pointer}
 .msg{background:var(--sky);border-radius:12px;padding:14px 18px;text-align:center;margin:20px 0 0}
-@media (min-width:1500px){body{font-size:21px}}
+@media (min-width:1500px){body{font-size:21px}.wrap{padding-top:8px}.teams{margin-top:12px}.names li{padding:0}}
 @media (max-width:1100px){.teams{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:760px){.top{justify-content:center}.when{text-align:center;width:100%}.top img.logo{height:50px}.top>a{width:100%;display:flex;justify-content:center}.name{flex-basis:100%}}
+@media (max-width:760px){.top{justify-content:center}.when{text-align:center;width:100%}.top img.logo{height:50px}h1 img{width:min(100%,440px)}.top>a{width:100%;display:flex;justify-content:center}.name{flex-basis:100%}}
 @media (max-width:640px){.teams{grid-template-columns:minmax(0,1fr);gap:14px}.pts{font-size:2.7rem}.bar h2{font-size:1.9rem}}
 @media print{@page{size:letter landscape;margin:.35in}body{font-size:14px;background:#fff;-webkit-print-color-adjust:exact;print-color-adjust:exact}.wrap{padding:0}.teams{grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:10px}
-  .foot{display:none}h1{font-size:44px}.top{flex-wrap:nowrap}.name{flex:1}.top>a{width:auto}.top img.logo{height:46px}.when{width:auto;min-width:130px;text-align:right}.bar{padding:8px 9px;gap:8px}.bar h2{font-size:22px}.pts{font-size:32px}.tile{width:36px;height:47px}.tile img{width:23px;margin-top:8px}.who{padding:8px 9px}.place{font-size:12px}.pts small{font-size:12px}.big .names{font-size:11.5px}.big .names li{padding:0}.xl .names{font-size:10px;columns:3;column-gap:6px}.xl .names li{padding:0}}
+  .foot{display:none}h1 img{width:400px}.top{flex-wrap:nowrap}.name{flex:1}.top>a{width:auto}.top img.logo{height:46px}.when{width:auto;min-width:130px;text-align:right}.bar{padding:8px 9px;gap:8px}.bar h2{font-size:22px}.pts{font-size:32px}.tile{width:36px;height:47px}.tile img{width:23px;margin-top:8px}.who{padding:8px 9px}.place{font-size:12px}.pts small{font-size:12px}.big .names{font-size:11.5px}.big .names li{padding:0}.xl .names{font-size:10px;columns:3;column-gap:6px}.xl .names li{padding:0}}
 </style>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-BVVCYT1LLT"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-BVVCYT1LLT');</script>
@@ -58,7 +58,7 @@ h1{font-family:var(--display);font-weight:800;font-size:clamp(3.2rem,6vw,5rem);l
 <main class="wrap">
   <div class="top">
     <a href="index.html"><img class="logo" src="images/logo.svg" alt="Bird Bam Mahjong Club" width="155" height="62"></a>
-    <div class="name"><h1>Windfall</h1><p class="sub" id="sub">Team standings, January 3–31</p></div>
+    <div class="name"><h1><picture><source media="(max-width:760px)" srcset="images/windfall-banner-tall.png" width="900" height="371"><img src="images/windfall-banner-wide.png" alt="Windfall" width="1500" height="330"></picture></h1><p class="sub" id="sub">Team standings, January 3–31</p></div>
     <p class="when" id="when" aria-live="polite"></p>
   </div>
   <p class="msg" id="msg">Loading the standings…</p>
@@ -86,7 +86,7 @@ h1{font-family:var(--display);font-weight:800;font-size:clamp(3.2rem,6vw,5rem);l
     }).join("");
     $("when").textContent = "Updated " + d.at;
     const most = Math.max(...d.teams.map(t => t.names.length + (t.more ? 1 : 0)));
-    $("teams").className = "teams" + (most > 64 ? " xl" : most > 40 ? " big" : "");
+    $("teams").className = "teams" + (most > 58 ? " xl" : most > 40 ? " big" : "");
     $("teams").hidden = false; $("msg").hidden = true; have = true;
   }
   async function load(){
