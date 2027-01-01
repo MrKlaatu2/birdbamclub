@@ -286,6 +286,11 @@ section.block.band{background:var(--sand)}
 .hh-prizes li{background:#fff;border-radius:10px;padding:8px;font-weight:600;font-size:.9rem;line-height:1.25;color:#16224D}
 .hh-prizes li b{display:block;font-family:var(--display);font-weight:800;font-size:1.2rem;color:#A8763E}
 .hh-prizes .hh-dbl{margin:8px 0 0!important;font-family:var(--display);font-weight:800;font-size:1.2rem;color:#1E6B35!important}
+.wf-tag{font-family:var(--display);font-weight:800;font-size:1.2rem;letter-spacing:.02em;color:#1F4D3A!important;margin-top:2px!important;line-height:1.25}
+.wf-steps span{background:#7A1F2B}.wf-steps b{color:#1F4D3A}
+.wf-prize{margin-top:12px;background:#7A1F2B;border-radius:12px;padding:14px 16px;text-align:center}
+.contest+.wf-prize p,.wf-prize p{margin:0;color:#fff;font-size:1rem;line-height:1.4}
+.wf-prize .wf-big{font-family:var(--display);font-weight:800;font-size:1.7rem;line-height:1.1;margin-bottom:4px}
 @media (max-width:560px){.hh-steps,.hh-prizes ul{grid-template-columns:minmax(0,1fr)}}
 .tw-goal{margin-top:16px;background:#7C2524;color:#F8F7F1;border-radius:12px;padding:16px 18px;text-align:center;clip-path:polygon(0 0,100% 0,97% 50%,100% 100%,0 100%,3% 50%)}
 .tw-goal p{margin:0;color:#F8F7F1!important;font-size:1rem}
@@ -672,35 +677,30 @@ footer.site .brand p span{display:block;font-family:var(--body);font-weight:400;
         </div>
 
         <!-- Contest: shown between data-from and data-until (LA time); otherwise the fallback. Settings and live data come from js/contest.js. -->
-        <div class="panel" id="contest" data-contest="Holiday Hands" data-from="2026-12-01" data-until="2026-12-31">
+        <div class="panel" id="contest" data-contest="Windfall" data-from="2026-12-31" data-until="2027-01-31">
           <div class="contest">
             <div>
-              <button class="flyer-btn" type="button" data-full="images/holidayhands.jpg" data-alt="Holiday Hands contest flyer, full size" aria-label="View the full Holiday Hands flyer"><img src="images/holidayhands.jpg" alt="Holiday Hands contest flyer" width="773" height="1000"></button>
+              <button class="flyer-btn" type="button" data-full="images/windfall.jpg" data-alt="Windfall contest flyer, full size" aria-label="View the full Windfall flyer"><img src="images/windfall.jpg" alt="Windfall contest flyer" width="935" height="1210"></button>
               <p class="hint">Tap to enlarge</p>
             </div>
             <div>
-              <p class="eyebrow" id="contest-label">December's open play contest</p>
-              <h3 style="color:#8B1E1E">Holiday Hands</h3>
-              <p class="hh-tag">8 nights of Hanukkah + 12 days of Christmas = <b>20 special hands</b></p>
-              <p>An add-on card to play alongside your 2026 NMJL card.</p>
+              <p class="eyebrow" id="contest-label">January's open play contest</p>
+              <h3 style="color:#7A1F2B">Windfall</h3>
+              <p class="wf-tag">Four Teams. Four Winds. Don’t blow your chance!</p>
+              <p>Join a team and play together, <span style="white-space:nowrap">January 3&ndash;31</span>. You don’t have to be a top mahjer to help your team win.</p>
             </div>
           </div>
-          <ol class="hh-steps">
-            <li><span>1</span><b>Grab a card</b> Free at the front desk at any December open play</li>
-            <li><span>2</span><b>Make a Holiday Hand</b> It counts as a valid mahjong at the club</li>
-            <li><span>3</span><b>Get it stamped</b> Most stamped hands by Dec 31 wins</li>
+          <ol class="hh-steps wf-steps">
+            <li><span>1</span><b>Draw your team</b> Pull a wind tile at your first January open play</li>
+            <li><span>2</span><b>Come play</b> Every visit and every mahjong earns team points</li>
+            <li><span>3</span><b>Win together</b> The team with the most points on January 31 wins</li>
           </ol>
-          <div class="hh-prizes">
-            <p class="hh-ph">Prizes</p>
-            <ul>
-              <li><b>1st</b> One month free membership</li>
-              <li><b>2nd</b> $100 gift certificate</li>
-              <li><b>3rd</b> 4 free open plays in January</li>
-            </ul>
-            <p class="hh-dbl">Complete all 20 hands and DOUBLE YOUR PRIZE!</p>
+          <div class="wf-prize">
+            <p class="wf-big">Win a FREE WEEK of membership!</p>
+            <p>For the whole winning team, February 1&ndash;7. Existing members get a free one-week extension.</p>
           </div>
-          <div class="contest-links" style="justify-content:center"><a class="btn ghost small" href="holidayhands.html">See the rules &amp; prizes</a><a class="btn ghost small" href="thankswinning.html">Thankswinning results</a></div>
-          <p class="fine" style="text-align:center">Open to players 18+. Winners announced by January 4. <a href="hallowin-winners.html">See the HalloWIN winners</a></p>
+          <div class="contest-links" style="justify-content:center"><a class="btn ghost small" href="windfall.html">See the rules</a><a class="btn ghost small" href="standings.html">Team standings</a></div>
+          <p class="fine" style="text-align:center">No purchase necessary. 18+. Play at least twice in January to share in the prize. See <a href="windfall.html">official rules</a>.</p>
         </div>
         <template id="contest-fallback">
           <h3>Open play contests</h3>
@@ -994,7 +994,7 @@ footer.site .brand p span{display:block;font-family:var(--body);font-weight:400;
   <img id="flyer-img" alt="">
 </dialog>
 
-<script src="js/contest.js?v=20261201"></script>
+<script src="js/contest.js?v=20270101"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/js/brands.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/js/fontawesome.min.js"></script>
 <script>

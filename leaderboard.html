@@ -116,7 +116,7 @@ footer a{color:#D9D4C4}
   <div class="wrap"><span>© <span id="year">2026</span> Bird Bam Mahjong Club LLC</span><span><a href="index.html">Home</a> · <a href="privacy.html">Privacy policy</a></span></div>
 </footer>
 
-<script src="js/contest.js?v=20261201"></script>
+<script src="js/contest.js?v=20270101"></script>
 <script>
 (async function(){
   const c = window.BOARD_CONTEST || window.CONTEST, now = window.CONTEST, esc = s => String(s).replace(/[&<>"]/g, ch => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[ch]));
@@ -146,6 +146,11 @@ footer a{color:#D9D4C4}
   if(now && now !== c && now.type === "card"){
     const n = document.createElement("p"); n.className = "now-playing";
     n.innerHTML = `<b>Now playing: ${esc(now.name)}!</b> ${months[+now.month.slice(5)-1]}'s contest is scored on cards at the club. <a href="${esc(now.rules)}">See the rules &amp; prizes</a>`;
+    document.getElementById("intro").after(n);
+  }
+  if(now && now !== c && now.type === "teams"){
+    const n = document.createElement("p"); n.className = "now-playing";
+    n.innerHTML = `<b>Now playing: ${esc(now.name)}!</b> ${months[+now.month.slice(5)-1]}'s contest is played in teams. <a href="standings.html">See the team standings</a>`;
     document.getElementById("intro").after(n);
   }
   const {list, total} = await window.loadLeaderboard(c);

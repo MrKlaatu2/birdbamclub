@@ -1,7 +1,7 @@
 /* Bird Bam monthly contests: settings and live leaderboard.
    Add each month's contest to CONTESTS below. The site shows the contest whose dates include today
    (Los Angeles time); between contests it shows the most recent one.
-   type "card": paper-card contest with no online leaderboard (Holiday Hands).
+   type "card": paper-card contest with no online leaderboard (Holiday Hands). type "teams": team contest with its own page, standings.html (Windfall).
    Leaderboard sheet layout: column A = name, B = points or mahjongs, C = instant-prize emoji (optional).
    type "points": individual points race (HalloWIN). type "meter": club-wide total with price tiers (Thankswinning). */
 window.CONTESTS = [
@@ -58,6 +58,16 @@ window.CONTESTS = [
   month: "2026-12",
   from: "2026-12-01", until: "2026-12-31",
   rules: "holidayhands.html"
+},
+{
+  /* type "teams": team contest scored in the Score Desk; live standings are on standings.html */
+  name: "Windfall",
+  type: "teams",
+  accent: "#7A1F2B",
+  titleHtml: 'Windfall',
+  month: "2027-01",
+  from: "2027-01-01", until: "2027-01-31",
+  rules: "windfall.html"
 }
 ];
 
@@ -67,7 +77,7 @@ window.CONTESTS = [
   const list = window.CONTESTS;
   window.CONTEST = list.find(c => today >= c.from && today <= c.until) || [...list].reverse().find(c => today > c.until) || list[0];
   /* The leaderboard page shows the current contest if it has one; otherwise the most recent contest that did */
-  const hasBoard = c => c.type !== "card";
+  const hasBoard = c => c.type !== "card" && c.type !== "teams";
   window.BOARD_CONTEST = hasBoard(window.CONTEST) ? window.CONTEST : [...list].reverse().find(c => hasBoard(c) && today > c.until) || list[0];
   window.contestByName = name => list.find(c => c.name.toLowerCase() === String(name).toLowerCase());
 })();
