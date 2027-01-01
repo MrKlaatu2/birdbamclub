@@ -1039,6 +1039,7 @@ function flagSessions(){
   let live = null, next = null, best = Infinity;
   tiles.forEach(el => {
     const d = +el.dataset.day, st = d*24 + +el.dataset.start, en = d*24 + +el.dataset.end;
+    if(now.date === "2026-12-31" && d === 4 && +el.dataset.start === 18.5) return;  /* closed New Year's Eve */
     if(t >= st && t < en) live = el;
     const wait = (st - t + week) % week;
     if(wait > 0 && wait < best){best = wait; next = el;}
